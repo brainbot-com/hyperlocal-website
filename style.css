@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --orange: #FF4F00;
+    --bg: #e8e8e8;
+    --box-bg: #f5f5f5;
+    --text: #1a1a1a;
+    --text-light: #666666;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.box {
+    max-width: 520px;
+    width: 100%;
+    background: var(--box-bg);
+    padding: 3rem;
+    border: 2px solid var(--orange);
+    box-shadow: 8px 8px 0 rgba(255, 79, 0, 0.15);
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+    color: var(--text);
+}
+
+.tagline {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--orange);
+    margin-bottom: 2rem;
+}
+
+p {
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text);
+}
+
+.highlight {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.product {
+    margin: 2rem 0;
+    font-size: 1.05rem;
+}
+
+.product strong {
+    color: var(--orange);
+    font-weight: 700;
+}
+
+.product a {
+    color: var(--orange);
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.product a:hover {
+    opacity: 0.7;
+}
+
+.callout {
+    font-size: 1.125rem;
+    font-weight: 600;
+    text-align: center;
+    margin: 2rem 0 2.5rem;
+    color: var(--text);
+}
+
+.newsletter {
+    text-align: center;
+    margin: 2rem 0 1rem;
+    font-size: 1rem;
+    color: var(--text-light);
+}
+
+.contact {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.contact a {
+    color: var(--orange);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    border-bottom: 2px solid var(--orange);
+    padding-bottom: 2px;
+    transition: opacity 0.2s ease;
+}
+
+.contact a:hover {
+    opacity: 0.7;
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+    .box {
+        padding: 2rem;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .tagline {
+        font-size: 1.1rem;
+    }
+    
+    p {
+        font-size: 0.95rem;
+    }
+    
+    .stats {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .number {
+        font-size: 1.75rem;
+    }
+}
+
+/* Text selection */
+::selection {
+    background: var(--orange);
+    color: white;
+}
+
+::-moz-selection {
+    background: var(--orange);
+    color: white;
+}
